@@ -14,6 +14,7 @@ import 'package:floradex_3001/pages/auth_gate.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  // Inisialisasi SharedPreferences.
 
   // Inisialisasi Firebase.
   await Firebase.initializeApp(
