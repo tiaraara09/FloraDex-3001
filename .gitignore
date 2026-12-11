@@ -50,3 +50,6 @@ app.*.map.json
 # Android signing credentials
 *.jks
 key.properties
+
+# API Key
+env.json

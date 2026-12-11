@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "882933414284",
+    "project_id": "floradex-3001",
+    "storage_bucket": "floradex-3001.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:882933414284:android:24a1c996a551210dab3ea9",
+        "android_client_info": {
+          "package_name": "com.example.floradex_3001"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKySnlzQlXsOScBHNIdVocd5cK6VBz2a4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
